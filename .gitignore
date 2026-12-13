@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments and secrets
+.venv/
+venv/
+.env
+.env.*
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Streamlit local secrets (config.toml stays tracked)
+.streamlit/secrets.toml
+
+# Generated pipeline outputs
+data/processed/*.json
+
+# Raw downloads and caches (ROR dump, crawled pages, Wikidata cache, local CSVs)
+data/raw/*
+
+# Temp files
+*.tmp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Always keep placeholders and the seed catalog
+!.gitkeep
+!data/raw/.gitkeep
+!data/seed/
+!data/seed/curated_programs.csv
